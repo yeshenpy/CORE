@@ -5,6 +5,14 @@
 [![License: Non-Commercial](https://img.shields.io/badge/License-Non--Commercial-red.svg)](LICENSE)
 [![Benchmarks](https://img.shields.io/badge/Benchmarks-MCNC%20%2B%20GSRC-orange.svg)](#benchmarks)
 
+> [!NOTE]
+> **Correction to Section 4.2**
+>
+> During the calculation of the percentage improvements, the HPWL value of CORE on n300 was inadvertently entered as 369,242 instead of 469,242 (4 to 3). This resulted in an
+> overestimation of both the improvement on n300 and the average improvement across all eight benchmarks. The correct HPWL reduction on n300 is **1.6%** rather than 22.6%, and the correct average reduction is **10.3%** rather than 12.9%.
+> The experimental results reported in Table 1 remain unchanged. This correction does not affect the main conclusions of the paper.
+
+
 **EA+RL hybrid framework** for B\*-Tree floorplanning, reproducing the approach described in the NeurIPS 2025 paper and reporting strong results on MCNC and GSRC benchmarks.
 
 > **CORE: Collaborative Optimization with Reinforcement Learning and Evolutionary Algorithm for Floorplanning**  
@@ -29,7 +37,7 @@ To the best of our knowledge, this is the **first open-source RL-based floorplan
 
 ## Abstract
 
-Floorplanning is the initial step in the physical design process of Electronic Design Automation (EDA), directly influencing subsequent placement, routing, and final power of the chip. However, the solution space in floorplanning is vast, and current algorithms often struggle to explore it sufficiently, making them prone to getting trapped in local optima. To achieve efficient floorplanning, we propose **CORE**, a general and effective solution optimization framework that synergizes Evolutionary Algorithms (EAs) and Reinforcement Learning (RL) for high-quality layout search and optimization. Specifically, we propose the Clustering-based Diversified Evolutionary Search that directly perturbs layouts and evolves them based on novelty and performance. Additionally, we model the floorplanning problem as a sequential decision problem with B\*-Tree representation and employ RL for efficient learning. To efficiently coordinate EAs and RL, we propose the reinforcement-driven mechanism and evolution-guided mechanism. The former accelerates population evolution through RL, while the latter guides RL learning through EAs. The experimental results on the MCNC and GSRC benchmarks demonstrate that CORE outperforms other strong baselines in terms of wirelength and area utilization metrics, achieving a **12.9% improvement in wirelength**.
+Floorplanning is the initial step in the physical design process of Electronic Design Automation (EDA), directly influencing subsequent placement, routing, and final power of the chip. However, the solution space in floorplanning is vast, and current algorithms often struggle to explore it sufficiently, making them prone to getting trapped in local optima. To achieve efficient floorplanning, we propose **CORE**, a general and effective solution optimization framework that synergizes Evolutionary Algorithms (EAs) and Reinforcement Learning (RL) for high-quality layout search and optimization. Specifically, we propose the Clustering-based Diversified Evolutionary Search that directly perturbs layouts and evolves them based on novelty and performance. Additionally, we model the floorplanning problem as a sequential decision problem with B\*-Tree representation and employ RL for efficient learning. To efficiently coordinate EAs and RL, we propose the reinforcement-driven mechanism and evolution-guided mechanism. The former accelerates population evolution through RL, while the latter guides RL learning through EAs. The experimental results on the MCNC and GSRC benchmarks demonstrate that CORE outperforms other strong baselines in terms of wirelength and area utilization metrics, achieving a **10.3% improvement in wirelength**.
 
 ## Key Features
 
@@ -166,7 +174,7 @@ CORE achieves **state-of-the-art performance** on standard floorplanning benchma
 | Method | Wirelength Improvement |
 |--------|----------------------|
 | Previous best (reported in paper) | Baseline |
-| **CORE (Ours)** | **-12.9%** ⬇️ |
+| **CORE (Ours)** | **-10.3%** ⬇️ |
 
 > CORE represents the **first evolutionary reinforcement learning (ERL) algorithm for floorplanning**, surpassing all existing RL-based and traditional methods.
 
