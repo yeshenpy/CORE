@@ -6,11 +6,10 @@
 [![Benchmarks](https://img.shields.io/badge/Benchmarks-MCNC%20%2B%20GSRC-orange.svg)](#benchmarks)
 
 > [!NOTE]
-> **Correction to Section 4.2**
->
-> During the calculation of the percentage improvements, the HPWL value of CORE on n300 was inadvertently entered as 369,242 instead of 469,242 (4 to 3). This resulted in an
+> **Correction to Section 4.2**: During the calculation of the percentage improvements, the HPWL value of CORE on n300 was inadvertently entered as 369,242 instead of 469,242 (4 to 3). This resulted in an
 > overestimation of both the improvement on n300 and the average improvement across all eight benchmarks. The correct HPWL reduction on n300 is **1.6%** rather than 22.6%, and the correct average reduction is **10.3%** rather than 12.9%.
 > The experimental results reported in Table 1 remain unchanged. This correction does not affect the main conclusions of the paper.
+> **If you encounter any issues, please feel free to contact me.**
 
 
 **EA+RL hybrid framework** for B\*-Tree floorplanning, reproducing the approach described in the NeurIPS 2025 paper and reporting strong results on MCNC and GSRC benchmarks.
@@ -30,7 +29,7 @@ To the best of our knowledge, this is the **first open-source RL-based floorplan
 
 ## 🎯 Highlights
 
-- 🥇 **Strong benchmark performance**: Reports **12.9% improvement in wirelength** on standard benchmarks (see paper)
+- 🥇 **Strong benchmark performance**: Reports **10.3% improvement in wirelength** on standard benchmarks (see paper)
 - 🚀 **First ERL Algorithm for Floorplanning**: Pioneering evolutionary reinforcement learning approach
 - ⚡ **Efficient Optimization**: Synergizes Evolutionary Algorithms (EAs) and Reinforcement Learning (RL)
 - 📊 **Comprehensive Benchmarks**: Evaluated on MCNC and GSRC standard benchmarks
